@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 11 js - Via Cep</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card shadow">
+           <div class="card-header bg-primary text-white">
+            <h4 class="text-center">Consulte o seu endereço</h4>
+           </div>
+
+        <div class="card-body">
+            <form action="">
+                <div class="mb-3"> <!--Margin bottom de 3-->
+                    <label for="cep" class="form-label">Digite o CEP:</label>
+                    <input type="text" class="form-control" id="cep" placeholder="Ex: 12345-678">
+                </div>
+                <div class="alert alert-danger d-none" id="alert" role="alert">
+                    Erro ao buscar o CEP. Tente novamente.
+                </div>
+                <div class="mb-3">
+                    <label for="logradouro" class="form-label">Logradouro:</label>
+                    <input type="text" class="form-control" id="logradouro">
+                </div>
+                <div class="mb-3">
+                    <label for="bairro" class="form-label">Bairro:</label>
+                    <input type="text" class="form-control" id="bairro">
+                </div>
+                <div class="mb-3">
+                    <label for="cidade" class="form-label">Cidade:</label>
+                    <input type="text" class="form-control" id="cidade">
+                </div>
+                <div class="mb-3">
+                    <label for="uf" class="form-label">UF:</label>
+                    <input type="text" class="form-control" id="uf">
+                </div>
+            </form>
+        </div>
+    </div> 
+    <div class="card mt-4 d-none shadow" id="cardResultado">
+        <div class="card-header bg-sucess test-white">
+            <h5 class="text-center">Endereço Encontrado</h5>
+        </div>
+        <div class="card-body">
+            <p><strong>CEP</strong> <span id="resCep"></span></p>
+            <p><strong>Logradouro:</strong> <span id="resLogradouro"></span></p>
+            <p><strong>Bairro:</strong> <span id="resBairro"></span></p>
+            <p><strong>Cidade:</strong> <span id="resCidade"></span></p>
+            <p><strong>UF:</strong> <span id="resUf"></span></p>
+        </div>
+    </div>
+    </div>
+
+
+    <script src="scrip/script2.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
